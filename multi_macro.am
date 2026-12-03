@@ -1,0 +1,13 @@
+; Multi-Macro Test Case
+
+
+
+
+; Expanding macros in different order
+;It should not print second_m because the macro
+;call is made on a separate line without additional characters.
+START:  second_m
+    add $10, $11, $12
+    jmp MAIN
+    lb $1, 0($2)
+    sb $1, 0($3)

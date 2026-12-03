@@ -1,0 +1,4 @@
+Error in file multi_macro.am at line 9: The command does not exist.
+Error in file multi_macro.am at line 12: Invalid number received.
+Error in file multi_macro.am at line 13: Invalid number received.
+Error in multi_macro.am during first pass.

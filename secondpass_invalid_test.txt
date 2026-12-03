@@ -1,0 +1,5 @@
+Error in file secondpass_invalid_test.am at line 9: Symbol 'CONFLICT_SYM' cannot be both .extern and .entry.
+Error in file secondpass_invalid_test.am at line 14: Symbol 'MISSING_ENTRY_LABEL' used in .entry was not defined.
+Error in file secondpass_invalid_test.am at line 19:  Cannot branch to an external label 'EXTDEST'.
+Error in file secondpass_invalid_test.am at line 23: Undefined label 'NEVERDEFINEDLABEL' used as an operand.
+Errors found during second pass for secondpass_invalid_test.am. Output files will not be created.

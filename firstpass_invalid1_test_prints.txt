@@ -1,0 +1,13 @@
+Error in file firstpass_invalid1_test.am at line 7: The label name has foreign characters that are not numbers or letters.
+Error in file firstpass_invalid1_test.am at line 10: Invalid label name: first character is not an alphabetic letter
+Error in file firstpass_invalid1_test.am at line 13: label name 'sub' is a reserved keyword
+Error in file firstpass_invalid1_test.am at line 16: The command does not exist.
+Error in file firstpass_invalid1_test.am at line 19: Missing third operand for R-type instruction.
+Error in file firstpass_invalid1_test.am at line 22: Missing comma between parameters
+Error in file firstpass_invalid1_test.am at line 25: Missing second operand for R-type instruction.
+Error in file firstpass_invalid1_test.am at line 28: Unexpected comma
+Error in file firstpass_invalid1_test.am at line 31: Unexpected comma
+Error in file firstpass_invalid1_test.am at line 34: The number exceeds the allocated memory range.
+Error in file firstpass_invalid1_test.am at line 37: Register $35 is invalid.
+Error in file firstpass_invalid1_test.am at line 44: The label name has foreign characters that are not numbers or letters.
+Error in firstpass_invalid1_test.am during first pass.

@@ -1,0 +1,5 @@
+Error in file preassembler_errors.as at line 4: Macro name 'add' is a reserved keyword
+Error in file preassembler_errors.as at line 13: Macro name 'my_mcro' The macro name is already used by another macro.
+Error in file preassembler_errors.as at line 18: There are extraneous characters after a macro declaration
+Error in file preassembler_errors.as at line number 28: There are more than 80 characters.
+Error in preassembler_errors.as file during preassembler parsing.

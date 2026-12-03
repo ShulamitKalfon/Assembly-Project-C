@@ -1,0 +1,7 @@
+Error in file long_test.as at line number 25: There are more than 80 characters.
+Error in file long_test.as at line 42: Missing macro name.
+Error in file long_test.as at line 47: Missing macro name.
+Error in file long_test.as at line 56: There are extraneous characters after a macro declaration
+Error in file long_test.as at line 61: The macro name has foreign characters that are not numbers or letters.
+Error in file long_test.as at line 66: There are extraneous characters after a macro declaration
+Error in long_test.as file during preassembler parsing.

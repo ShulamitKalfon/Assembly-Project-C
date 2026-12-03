@@ -1,0 +1,6 @@
+﻿assembler
+*.o
+*.out
+*.exe
+*.d
+a.out
